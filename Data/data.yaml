@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['head', 'head_of_ct', 'head_of_t']
+
+roboflow:
+  workspace: arnos-workspace-n0bpo
+  project: stendoff2-data
+  version: dataset
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/arnos-workspace-n0bpo/stendoff2-data/dataset/dataset
