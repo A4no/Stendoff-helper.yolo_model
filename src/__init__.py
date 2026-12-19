@@ -1,0 +1,1 @@
+"""Screen detection application source package."""
